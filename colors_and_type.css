@@ -1,0 +1,259 @@
+/* ============================================================
+   HUMAGENTIC — Colors & Type
+   Human-centered Agentic AI brand
+   ============================================================ */
+
+/* Instrument Serif — brand display face */
+@font-face { font-family:'Instrument Serif'; font-style:normal; font-weight:400; font-display:swap; src:url('fonts/InstrumentSerif-Regular.ttf') format('truetype'); }
+@font-face { font-family:'Instrument Serif'; font-style:italic; font-weight:400; font-display:swap; src:url('fonts/InstrumentSerif-Italic.ttf') format('truetype'); }
+
+/* Geist — brand sans body face, static weights */
+@font-face { font-family:'Geist'; font-style:normal; font-weight:100; font-display:swap; src:url('fonts/Geist-Thin.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:100; font-display:swap; src:url('fonts/Geist-ThinItalic.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:normal; font-weight:200; font-display:swap; src:url('fonts/Geist-ExtraLight.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:200; font-display:swap; src:url('fonts/Geist-ExtraLightItalic.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:normal; font-weight:300; font-display:swap; src:url('fonts/Geist-Light.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:300; font-display:swap; src:url('fonts/Geist-LightItalic.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:normal; font-weight:400; font-display:swap; src:url('fonts/Geist-Regular.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:400; font-display:swap; src:url('fonts/Geist-Italic.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:normal; font-weight:500; font-display:swap; src:url('fonts/Geist-Medium.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:500; font-display:swap; src:url('fonts/Geist-MediumItalic.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:normal; font-weight:600; font-display:swap; src:url('fonts/Geist-SemiBold.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:600; font-display:swap; src:url('fonts/Geist-SemiBoldItalic.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:normal; font-weight:700; font-display:swap; src:url('fonts/Geist-Bold.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:700; font-display:swap; src:url('fonts/Geist-BoldItalic.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:normal; font-weight:800; font-display:swap; src:url('fonts/Geist-ExtraBold.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:800; font-display:swap; src:url('fonts/Geist-ExtraBoldItalic.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:normal; font-weight:900; font-display:swap; src:url('fonts/Geist-Black.woff2') format('woff2'); }
+@font-face { font-family:'Geist'; font-style:italic; font-weight:900; font-display:swap; src:url('fonts/Geist-BlackItalic.woff2') format('woff2'); }
+
+/* Geist Mono — brand mono face, variable + static fallbacks */
+@font-face { font-family:'Geist Mono'; font-style:normal; font-weight:100 900; font-display:swap; src:url('fonts/GeistMono_wght_.woff2') format('woff2-variations'), url('fonts/GeistMono-Regular.woff2') format('woff2'); }
+@font-face { font-family:'Geist Mono'; font-style:italic; font-weight:100 900; font-display:swap; src:url('fonts/GeistMono-Italic_wght_.woff2') format('woff2-variations'), url('fonts/GeistMono-Italic.woff2') format('woff2'); }
+
+:root {
+  /* ---- Brand ---- */
+  --huma-turquoise: #5CE1E6;          /* primary, signature */
+  --huma-turquoise-600: #2FCFD6;
+  --huma-turquoise-400: #8CEDF0;
+  --huma-turquoise-200: #C2F5F7;
+  --huma-turquoise-50:  #EBFBFC;
+
+  /* ---- Ink / surface ---- */
+  --huma-ink:        #0B1220;          /* near-black, copy */
+  --huma-ink-2:      #1A2236;          /* secondary heading */
+  --huma-ink-3:      #3E4A63;          /* body */
+  --huma-ink-4:      #6B7790;          /* muted */
+  --huma-ink-5:      #A3ACC0;          /* subtle */
+  --huma-line:       #E6E9F0;          /* borders */
+  --huma-line-2:     #F1F3F8;          /* inset borders */
+  --huma-surface:    #FFFFFF;
+  --huma-surface-2:  #F7F8FB;          /* page bg alt */
+  --huma-surface-3:  #EEF1F7;
+
+  /* ---- Dark surfaces (used in hero / cta panels) ---- */
+  --huma-dark:       #0B1220;
+  --huma-dark-2:     #111A2E;
+  --huma-dark-3:     #1C2744;
+
+  /* ---- Semantic ---- */
+  --huma-success: #22C48E;
+  --huma-warning: #F5B83D;
+  --huma-danger:  #E5484D;
+  --huma-info:    #5CE1E6;
+
+  /* ---- Semantic surfaces ---- */
+  --fg-1: var(--huma-ink);
+  --fg-2: var(--huma-ink-3);
+  --fg-3: var(--huma-ink-4);
+  --fg-muted: var(--huma-ink-5);
+  --bg-1: var(--huma-surface);
+  --bg-2: var(--huma-surface-2);
+  --bg-3: var(--huma-surface-3);
+  --accent: var(--huma-turquoise);
+  --accent-ink: #053C40;               /* text on turquoise */
+
+  /* ---- Type ---- */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans:    'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono:    'Geist', ui-sans-serif, system-ui, sans-serif;
+
+  /* ---- Radii ---- */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* ---- Spacing (4pt grid) ---- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* ---- Shadows ---- */
+  --shadow-xs: 0 1px 2px rgba(11,18,32,0.04);
+  --shadow-sm: 0 1px 3px rgba(11,18,32,0.06), 0 1px 2px rgba(11,18,32,0.04);
+  --shadow-md: 0 6px 16px -4px rgba(11,18,32,0.08), 0 2px 6px rgba(11,18,32,0.04);
+  --shadow-lg: 0 20px 40px -12px rgba(11,18,32,0.14), 0 8px 16px -8px rgba(11,18,32,0.06);
+  --shadow-glow: 0 10px 40px -10px rgba(92,225,230,0.55);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur-base: 240ms;
+  --dur-slow: 420ms;
+}
+
+/* ============================================================
+   Semantic type roles
+   ============================================================ */
+.huma-display-xl,
+.huma-h1,
+.huma-h2,
+.huma-h3,
+.huma-h4,
+.huma-eyebrow {
+  font-family: var(--font-display);
+  color: var(--fg-1);
+  letter-spacing: -0.01em;
+  line-height: 1.08;
+  font-weight: 400;
+  margin: 0;
+}
+
+.huma-display-xl { font-size: clamp(48px, 7vw, 96px); letter-spacing: -0.015em; font-weight: 400; }
+.huma-h1 { font-size: clamp(40px, 5.5vw, 72px); letter-spacing: -0.01em; }
+.huma-h2 { font-size: clamp(32px, 4vw, 56px); letter-spacing: -0.01em; }
+.huma-h3 { font-size: clamp(24px, 2.6vw, 36px); letter-spacing: -0.005em; line-height: 1.18; }
+.huma-h4 { font-size: 22px; letter-spacing: 0em; line-height: 1.25; font-weight: 400; }
+
+.huma-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--huma-ink-3);
+}
+
+.huma-lead {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--fg-2);
+  font-weight: 300;
+}
+
+.huma-body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--fg-2);
+  font-weight: 400;
+}
+
+.huma-small {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--fg-3);
+}
+
+/* Instrument Serif for accented / emphasized inline text */
+em, i, .huma-accent {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Inside headings, em stays serif italic */
+.huma-h1 em, .huma-h2 em, .huma-h3 em,
+.huma-h1 i,  .huma-h2 i,  .huma-h3 i {
+  font-family: var(--font-display);
+  font-style: italic;
+}
+
+/* Inside body/sans contexts, em switches to Instrument Serif italic */
+.huma-body em, .huma-lead em, .huma-small em {
+  font-family: var(--font-display);
+  font-style: italic;
+}
+
+.huma-mono {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--fg-2);
+}
+
+/* ============================================================
+   Primitives
+   ============================================================ */
+.huma-btn {
+  --btn-bg: var(--huma-ink);
+  --btn-fg: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: var(--r-pill);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: -0.005em;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out),
+              background var(--dur-fast) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.huma-btn:hover { background: var(--huma-ink-2); }
+.huma-btn:active { transform: scale(0.98); }
+
+.huma-btn--accent {
+  --btn-bg: var(--huma-turquoise);
+  --btn-fg: var(--accent-ink);
+}
+.huma-btn--accent:hover { background: var(--huma-turquoise-400); box-shadow: var(--shadow-glow); }
+
+.huma-btn--ghost {
+  --btn-bg: transparent;
+  --btn-fg: var(--huma-ink);
+  border-color: var(--huma-line);
+}
+.huma-btn--ghost:hover { background: var(--huma-surface-2); }
+
+.huma-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--r-pill);
+  background: var(--huma-turquoise-50);
+  color: var(--accent-ink);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--huma-turquoise-200);
+}
+
+.huma-card {
+  background: var(--bg-1);
+  border: 1px solid var(--huma-line);
+  border-radius: var(--r-lg);
+  padding: var(--s-6);
+  box-shadow: var(--shadow-sm);
+}
